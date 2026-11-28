@@ -1,5 +1,5 @@
-PyYAML==6.0.3
-boto3==1.40.74
-ruff==0.11.11
-coverage==7.10.7
-cfn-lint==1.46.0
+PyYAML==6.0.4
+boto3==1.44.11
+ruff==0.17.6
+coverage==7.17.5
+cfn-lint==1.61.0
